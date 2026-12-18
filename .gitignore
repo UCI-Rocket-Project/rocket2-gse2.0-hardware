@@ -26,3 +26,4 @@ fabrication/
 *.zip
 *.csv
 *.xml
+.history/
