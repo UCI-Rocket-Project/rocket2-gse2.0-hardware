@@ -50,7 +50,7 @@
         "silk_text_thickness": 0.1,
         "silk_text_upright": false,
         "zones": {
-          "border_display_style": 2,
+          "border_display_style": 0,
           "border_hatch_pitch": 0.5,
           "corner_radius": 0.0,
           "corner_smoothing": 0,
@@ -60,7 +60,7 @@
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.1,
+          "min_clearance": 0.0,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
           "pad_connection": 1,
@@ -754,7 +754,7 @@
         "uuid": "1eb2a3ff-e0fd-4343-8dba-716780a4d459"
       }
     ],
-    "used_designators": "#PWR473-648,C136-158,MOSFET1-38,Q18-19,R87-89,R94-96,R101-103,R108-110,R115-117,R122-124,R129-131,R136-138,R143-145,R150-152,R157-159,R164-166,R176-178,R183-185,R198-200,R205-207,R226-228,R233-235,R245-247,R262-264,U50-72",
+    "used_designators": "#PWR473-655,C136-159,MOSFET1-38,Q18-19,R87-89,R94-96,R101-103,R108-110,R115-117,R122-124,R129-131,R136-138,R143-145,R150-152,R157-159,R164-166,R176-178,R183-185,R198-200,R205-207,R226-228,R233-235,R245-247,R262-265,U50-72",
     "variants": []
   },
   "sheets": [
